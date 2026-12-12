@@ -1,0 +1,5 @@
+duckdb==2.0.1
+requests
+streamlit==1.68.0
+pandas
+pytest
